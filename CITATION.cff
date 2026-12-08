@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Same-window features inflate study-adherence prediction: analysis code"
+authors:
+  - family-names: Obiekwe
+    given-names: Kene Christopher
+    affiliation: Pan-Atlantic University
+  - family-names: Oliha
+    given-names: Festus
+    affiliation: Pan-Atlantic University
+    orcid: "https://orcid.org/0000-0001-5772-6919"
+license: MIT
